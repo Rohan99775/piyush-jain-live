@@ -46,7 +46,7 @@ export function FooterAndMobileBar() {
     <>
       <footer
         ref={footerRef}
-        className="relative overflow-hidden border-t border-[#D97706]/20 bg-[#FFFDF8] pb-28 pt-20 md:pb-14 sm:pt-24"
+        className="relative overflow-hidden border-t border-[#D97706]/20 bg-[#FFFDF8] pb-32 pt-16 md:pb-12 sm:pt-24"
       >
         {/* Warm festive bottom sunlit glow */}
         <div
@@ -185,13 +185,13 @@ export function FooterAndMobileBar() {
 
       {/* Sticky Mobile-Only Bottom Action Bar */}
       <div className="fixed inset-x-0 bottom-0 z-40 px-3 pb-3 pt-2 md:hidden">
-        <div className="mx-auto grid max-w-md grid-cols-2 gap-2 rounded-2xl festive-glass-strong p-2 shadow-[0_14px_40px_rgba(28,25,23,0.16)]">
+        <div className="mx-auto grid max-w-md grid-cols-[0.82fr_1.18fr] gap-2 rounded-2xl festive-glass-strong p-2 shadow-[0_14px_40px_rgba(28,25,23,0.16)]">
           <button
             type="button"
             onClick={() => scrollToSection("#reels")}
-            className="flex items-center justify-center gap-2 rounded-xl border border-[#D97706]/25 bg-[#FFF7ED] py-3 text-xs font-bold text-[#1C1917] transition-colors active:scale-95 cursor-pointer"
+            className="flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-[#D97706]/25 bg-[#FFF7ED] px-2 py-3 text-[11px] font-bold text-[#1C1917] transition-colors active:scale-95 min-[390px]:gap-2 min-[390px]:text-xs cursor-pointer"
           >
-            <Film className="h-4 w-4 text-[#EA580C]" />
+            <Film className="h-3.5 w-3.5 shrink-0 text-[#EA580C] min-[390px]:h-4 min-[390px]:w-4" />
             <span>Watch Reels</span>
           </button>
 
@@ -199,9 +199,9 @@ export function FooterAndMobileBar() {
             href={quickWhatsAppHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#D97706] via-[#EA580C] to-[#E11D48] py-3 text-xs font-extrabold text-white shadow-[0_8px_22px_rgba(234,88,12,0.35)] active:scale-95"
+            className="flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl bg-gradient-to-r from-[#D97706] via-[#EA580C] to-[#E11D48] px-2 py-3 text-[11px] font-extrabold text-white shadow-[0_8px_22px_rgba(234,88,12,0.35)] active:scale-95 min-[390px]:gap-2 min-[390px]:text-xs"
           >
-            <MessageCircle className="h-4 w-4" />
+            <MessageCircle className="h-3.5 w-3.5 shrink-0 min-[390px]:h-4 min-[390px]:w-4" />
             <span>Check Date on WhatsApp</span>
           </a>
         </div>

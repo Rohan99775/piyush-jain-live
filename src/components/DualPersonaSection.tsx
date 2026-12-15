@@ -63,20 +63,40 @@ export function DualPersonaSection() {
           );
       });
 
-      // Mobile & tablet clean entrance animations
-      mm.add("(max-width: 1023px)", () => {
+      // Mobile (max-width: 767px) & tablet (768px - 1023px): natural vertical flow, zero pinning
+      mm.add("(max-width: 767px)", () => {
+        gsap.set(".persona-card", { clearProps: "transform" });
         gsap.fromTo(
           ".persona-card",
-          { y: 36, opacity: 0 },
+          { y: 24, opacity: 0 },
           {
             y: 0,
             opacity: 1,
-            duration: 0.75,
-            stagger: 0.16,
+            duration: 0.65,
+            stagger: 0.14,
             ease: "power3.out",
             scrollTrigger: {
               trigger: pinStageRef.current,
-              start: "top 80%",
+              start: "top 86%",
+              once: true,
+            },
+          }
+        );
+      });
+
+      mm.add("(min-width: 768px) and (max-width: 1023px)", () => {
+        gsap.fromTo(
+          ".persona-card",
+          { y: 32, opacity: 0 },
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.72,
+            stagger: 0.15,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: pinStageRef.current,
+              start: "top 82%",
               once: true,
             },
           }
@@ -221,28 +241,28 @@ export function DualPersonaSection() {
                     <div className="absolute inset-0 bg-gradient-to-t from-[#1C1917]/90 via-[#1C1917]/40 to-transparent" />
 
                     {/* Pillar Badge & Number */}
-                    <div className="absolute left-5 right-5 top-5 flex items-center justify-between">
-                      <span className="inline-flex items-center gap-2 rounded-full bg-white/92 px-3.5 py-1.5 text-[11px] font-extrabold tracking-[0.18em] text-[#EA580C] uppercase shadow-sm backdrop-blur-md">
-                        <Icon className="h-3.5 w-3.5 text-[#E11D48]" />
+                    <div className="absolute left-4 right-4 top-4 flex items-center justify-between gap-2 sm:left-5 sm:right-5 sm:top-5">
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-white/92 px-3 py-1 text-[10px] font-extrabold tracking-[0.14em] text-[#EA580C] uppercase shadow-sm backdrop-blur-md sm:gap-2 sm:px-3.5 sm:py-1.5 sm:text-[11px] sm:tracking-[0.18em]">
+                        <Icon className="h-3.5 w-3.5 shrink-0 text-[#E11D48]" />
                         {pillar.badge}
                       </span>
-                      <span className="font-[family-name:var(--font-syne)] text-3xl font-extrabold text-white/45">
+                      <span className="font-[family-name:var(--font-syne)] text-2xl font-extrabold text-white/45 sm:text-3xl">
                         {pillar.number}
                       </span>
                     </div>
 
-                    <div className="absolute bottom-4 left-5 right-5">
-                      <p className="text-[11px] font-bold tracking-[0.16em] text-[#FDE68A] uppercase">
+                    <div className="absolute bottom-4 left-4 right-4 sm:left-5 sm:right-5">
+                      <p className="text-[10px] font-bold tracking-[0.14em] text-[#FDE68A] uppercase sm:text-[11px] sm:tracking-[0.16em]">
                         {pillar.subtitle}
                       </p>
-                      <h3 className="mt-1 font-[family-name:var(--font-syne)] text-2xl font-extrabold text-white sm:text-[1.7rem]">
+                      <h3 className="mt-1 font-[family-name:var(--font-syne)] text-xl font-extrabold text-white sm:text-[1.7rem]">
                         {pillar.title}
                       </h3>
                     </div>
                   </div>
 
                   {/* Body & Feature Checklist */}
-                  <div className="flex flex-1 flex-col justify-between bg-white p-6 pt-5 sm:p-7 sm:pt-6">
+                  <div className="flex flex-1 flex-col justify-between bg-white p-5 pt-4 sm:p-7 sm:pt-6">
                     <p className="text-sm leading-relaxed text-[#57534E]">
                       {pillar.description}
                     </p>

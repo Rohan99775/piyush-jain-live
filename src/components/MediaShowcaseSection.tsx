@@ -125,7 +125,7 @@ export function MediaShowcaseSection({
 
           <div className="yt-reveal grid gap-6 lg:grid-cols-12">
             {/* Featured Stage Player Frame */}
-            <div className="lg:col-span-7">
+            <div className="min-w-0 lg:col-span-7">
               <div className="overflow-hidden rounded-3xl festive-card">
                 <div className="relative aspect-video w-full overflow-hidden bg-[#1C1917]">
                   {inlinePlaying ? (
@@ -223,7 +223,7 @@ export function MediaShowcaseSection({
             </div>
 
             {/* Switchable Real YouTube Video Cards */}
-            <div className="flex flex-col justify-between gap-3.5 lg:col-span-5">
+            <div className="flex min-w-0 flex-col justify-between gap-3.5 lg:col-span-5">
               <div className="flex flex-col gap-3.5">
                 {siteConfig.youtubeVideos.map((video, idx) => {
                   const isActive = video.id === selectedVideo.id;
@@ -232,13 +232,13 @@ export function MediaShowcaseSection({
                       key={video.id}
                       type="button"
                       onClick={() => handleSelectVideo(video)}
-                      className={`group flex items-center gap-4 rounded-2xl p-3.5 text-left transition-all duration-300 cursor-pointer ${
+                      className={`group flex w-full min-w-0 items-center gap-3 rounded-2xl p-3 text-left transition-all duration-300 sm:gap-4 sm:p-3.5 cursor-pointer ${
                         isActive
                           ? "border-2 border-[#EA580C] bg-[#FFF7ED] shadow-[0_14px_34px_rgba(234,88,12,0.14)]"
                           : "festive-card hover:border-[#D97706]/45 hover:bg-[#FFF7ED]/50"
                       }`}
                     >
-                      <div className="relative h-20 w-28 shrink-0 overflow-hidden rounded-xl bg-[#1C1917]">
+                      <div className="relative h-16 w-24 shrink-0 overflow-hidden rounded-xl bg-[#1C1917] sm:h-20 sm:w-28">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={video.thumbnail}
@@ -313,23 +313,23 @@ export function MediaShowcaseSection({
               href={siteConfig.socials.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex w-fit items-center gap-2 rounded-full bg-gradient-to-r from-[#D97706] via-[#EA580C] to-[#E11D48] px-5 py-3 text-xs font-bold tracking-wide text-white shadow-[0_10px_26px_rgba(225,29,72,0.28)] transition-transform hover:scale-[1.02] sm:text-sm"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#D97706] via-[#EA580C] to-[#E11D48] px-5 py-3 text-xs font-bold tracking-wide text-white shadow-[0_10px_26px_rgba(225,29,72,0.28)] transition-transform hover:scale-[1.02] sm:w-fit sm:text-sm"
             >
-              <Instagram className="h-4 w-4" />
+              <Instagram className="h-4 w-4 shrink-0" />
               <span>Watch More on {siteConfig.socials.instagramHandle}</span>
-              <ExternalLink className="h-3.5 w-3.5" />
+              <ExternalLink className="h-3.5 w-3.5 shrink-0" />
             </a>
           </div>
 
-          {/* 3 Playable Vertical 9:16 Reel Cards */}
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {/* Playable Vertical 9:16 Reels — Touch-Scrollable Carousel on Mobile, 3-Col Grid on Desktop */}
+          <div className="no-scrollbar -mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-4 pt-1 sm:mx-0 sm:gap-5 sm:px-0 lg:grid lg:grid-cols-3 lg:gap-6 lg:overflow-visible lg:pb-0">
             {siteConfig.instagramReels.map((reel) => {
               const isPlayingInline = playingReelId === reel.id;
 
               return (
                 <article
                   key={reel.id}
-                  className="reel-card group relative flex flex-col overflow-hidden rounded-[28px] festive-card transition-all duration-300 hover:-translate-y-1 hover:border-[#EA580C]/50 hover:shadow-[0_22px_52px_rgba(234,88,12,0.14)]"
+                  className="reel-card group relative flex w-[260px] shrink-0 snap-center flex-col overflow-hidden rounded-[28px] festive-card transition-all duration-300 hover:-translate-y-1 hover:border-[#EA580C]/50 hover:shadow-[0_22px_52px_rgba(234,88,12,0.14)] sm:w-[290px] lg:w-auto"
                 >
                   {/* 9:16 Vertical Stage Frame */}
                   <div className="relative aspect-[9/16] w-full overflow-hidden bg-[#1C1917]">

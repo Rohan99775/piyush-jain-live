@@ -162,7 +162,7 @@ export function BookingSection({ preset }: BookingSectionProps) {
           {/* Interactive Booking Form */}
           <form
             onSubmit={handleSubmit}
-            className="booking-reveal festive-card rounded-3xl p-6 sm:p-8 lg:col-span-7"
+            className="booking-reveal festive-card min-w-0 rounded-3xl p-5 sm:p-8 lg:col-span-7"
           >
             <div className="grid gap-5 sm:grid-cols-2">
               {/* Client Name */}
@@ -180,7 +180,7 @@ export function BookingSection({ preset }: BookingSectionProps) {
                   value={clientName}
                   onChange={(e) => setClientName(e.target.value)}
                   placeholder="e.g., Rajesh Jain"
-                  className="w-full rounded-2xl border border-[#D97706]/25 bg-[#FFFDF8] px-4 py-3.5 text-sm font-medium text-[#1C1917] placeholder:text-[#57534E]/55 transition-colors focus:border-[#EA580C] focus:bg-white focus:outline-none"
+                  className="w-full rounded-2xl border border-[#D97706]/25 bg-[#FFFDF8] px-4 py-3.5 text-base font-medium text-[#1C1917] placeholder:text-[#57534E]/55 transition-colors focus:border-[#EA580C] focus:bg-white focus:outline-none sm:text-sm"
                 />
               </div>
 
@@ -197,7 +197,7 @@ export function BookingSection({ preset }: BookingSectionProps) {
                   id="booking-event-type"
                   value={eventType}
                   onChange={(e) => setEventType(e.target.value)}
-                  className="w-full rounded-2xl border border-[#D97706]/25 bg-[#FFFDF8] px-4 py-3.5 text-sm font-medium text-[#1C1917] transition-colors focus:border-[#EA580C] focus:bg-white focus:outline-none"
+                  className="w-full rounded-2xl border border-[#D97706]/25 bg-[#FFFDF8] px-4 py-3.5 text-base font-medium text-[#1C1917] transition-colors focus:border-[#EA580C] focus:bg-white focus:outline-none sm:text-sm"
                 >
                   {siteConfig.bookingOptions.eventTypes.map((type) => (
                     <option
@@ -225,7 +225,7 @@ export function BookingSection({ preset }: BookingSectionProps) {
                   type="date"
                   value={eventDate}
                   onChange={(e) => setEventDate(e.target.value)}
-                  className="w-full rounded-2xl border border-[#D97706]/25 bg-[#FFFDF8] px-4 py-3.5 text-sm font-medium text-[#1C1917] transition-colors focus:border-[#EA580C] focus:bg-white focus:outline-none"
+                  className="w-full rounded-2xl border border-[#D97706]/25 bg-[#FFFDF8] px-4 py-3.5 text-base font-medium text-[#1C1917] transition-colors focus:border-[#EA580C] focus:bg-white focus:outline-none sm:text-sm"
                 />
               </div>
 
@@ -244,7 +244,7 @@ export function BookingSection({ preset }: BookingSectionProps) {
                   value={cityVenue}
                   onChange={(e) => setCityVenue(e.target.value)}
                   placeholder="e.g., Indore / Bhopal / Jaipur"
-                  className="w-full rounded-2xl border border-[#D97706]/25 bg-[#FFFDF8] px-4 py-3.5 text-sm font-medium text-[#1C1917] placeholder:text-[#57534E]/55 transition-colors focus:border-[#EA580C] focus:bg-white focus:outline-none"
+                  className="w-full rounded-2xl border border-[#D97706]/25 bg-[#FFFDF8] px-4 py-3.5 text-base font-medium text-[#1C1917] placeholder:text-[#57534E]/55 transition-colors focus:border-[#EA580C] focus:bg-white focus:outline-none sm:text-sm"
                 />
               </div>
             </div>
@@ -308,7 +308,7 @@ export function BookingSection({ preset }: BookingSectionProps) {
           </form>
 
           {/* Live WhatsApp Message Preview Card */}
-          <div className="booking-reveal flex flex-col justify-between rounded-3xl festive-card p-6 sm:p-8 lg:col-span-5">
+          <div className="booking-reveal flex min-w-0 flex-col justify-between rounded-3xl festive-card p-5 sm:p-8 lg:col-span-5">
             <div>
               <div className="flex items-center justify-between border-b border-[#D97706]/15 pb-4">
                 <div className="flex items-center gap-3">

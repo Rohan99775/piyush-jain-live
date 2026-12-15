@@ -51,7 +51,7 @@ export interface OccasionPackage {
 
 export const siteConfig = {
   brandName: "Anchor Piyush (Monty)",
-  shortLogo: "PIYUSH // LIVE",
+  shortLogo: "Anchor Piyush Jain",
   tagline: "Professional Event Anchor & Devotional / Celebration Singer",
   heroHeadline: "ONE VOICE. PURE JOY. UNFORGETTABLE CELEBRATIONS.",
   heroHeadlineLines: [
@@ -92,8 +92,8 @@ export const siteConfig = {
   },
   navLinks: [
     { label: "About", href: "#about" },
-    { label: "Videos", href: "#performances" },
-    { label: "Reels", href: "#reels" },
+    { label: "Performances", href: "#performances" },
+    { label: "Videos & Reels", href: "#reels" },
     { label: "Gallery", href: "#gallery" },
     { label: "Book Now", href: "#book-now" },
   ],

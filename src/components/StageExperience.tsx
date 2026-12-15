@@ -54,7 +54,7 @@ export function StageExperience() {
       <StageSpotlight />
       <Navbar />
 
-      <main className="relative z-10 min-h-screen bg-[#FFFDF8]">
+      <main className="relative z-10 min-h-screen w-full overflow-x-hidden bg-[#FFFDF8]">
         <HeroSection
           ready={heroReady}
           onWatchShowreel={handleWatchShowreel}
